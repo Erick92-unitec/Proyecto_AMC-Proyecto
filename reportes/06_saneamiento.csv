@@ -1,0 +1,23 @@
+﻿etapa,concepto,conteo,detalle
+Lectura inicial,Filas leídas de Training_data.csv,29820,15 columnas
+Lectura inicial,custid únicos iniciales,29809,Incluye 11 IDs repetidos
+Centinelas fecha,created: centinelas '1/0/00' a NaN,0,Total NaN en created = 0
+Centinelas fecha,created: centinelas '1/1/04' a NaN,0,Total NaN en created = 0
+Centinelas fecha,firstorder: centinelas '1/0/00' a NaN,12,Total NaN en firstorder = 16
+Centinelas fecha,firstorder: centinelas '1/1/04' a NaN,4,Total NaN en firstorder = 16
+Centinelas fecha,lastorder: centinelas '1/0/00' a NaN,23,Total NaN en lastorder = 33
+Centinelas fecha,lastorder: centinelas '1/1/04' a NaN,10,Total NaN en lastorder = 33
+Deduplicación custid,IDs duplicados detectados,11,22 filas involucradas
+Deduplicación custid,IDs con retained contradictorio (eliminados completos),5,"GAWC5Y, JC6YFC, JL8ZY5, VHRL89, ZA6HL8"
+Deduplicación custid,Filas eliminadas por retained contradictorio,10,Regla: historias incompatibles
+Deduplicación custid,IDs con retained coincidente (conserva created más reciente),6,"5BKGH2, EQTCV3, KUD25X, N2JL9X, QJEFPC, XW9FJZ"
+Deduplicación custid,Filas conservadas de IDs coincidentes,6,De 12 filas involucradas
+Deduplicación custid,Filas eliminadas por deduplicación de IDs coincidentes,6,Regla: conservar registro con created más reciente
+Deduplicación custid,Total filas eliminadas en deduplicación,16,Regla A + Regla B
+Deduplicación custid,Filas tras deduplicación,29804,100% custid únicos
+Ingeniería temporal,antiguedad_dias: valores NaN,0,Referencia fija: 2018-01-16
+Ingeniería temporal,dias_a_1a_compra: valores negativos recortados a 0,654,Ruido de captura: firstorder < created
+Ingeniería temporal,dias_a_1a_compra: valores NaN tras recorte,16,Provenientes de centinelas en firstorder
+Matriz final,Filas en matriz_modelado.parquet,29804,10 columnas (9 predictoras + churn)
+Matriz final,Registros con churn = 1 (fuga),6124,20.5476%
+Matriz final,Registros con churn = 0 (retenido),23680,79.4524%

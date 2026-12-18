@@ -1,0 +1,4 @@
+﻿ranking_auc,C,auc_entrenamiento,auc_entrenamiento_std,auc_validacion,auc_validacion_std,brecha_auc,recall_validacion,recall_validacion_std,pr_auc_validacion,pr_auc_validacion_std,tiempo_s
+3,0.1,0.686053,0.001598,0.669221,0.008376,0.016832,0.564807,0.013208,0.328222,0.009323,294.1
+1,1.0,0.721013,0.002102,0.680047,0.006041,0.040965,0.579093,0.035095,0.335113,0.006943,260.1
+2,10.0,0.766844,0.000862,0.676906,0.003386,0.089938,0.605422,0.01867,0.33383,0.003642,257.11

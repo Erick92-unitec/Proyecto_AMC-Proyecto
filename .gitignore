@@ -1,0 +1,12 @@
+credenciales/
+*.json
+.venv/
+__pycache__/
+.streamlit/secrets.toml
+ARCHIVO/
+ciego/
+datos/
+modelos/*.joblib
+reportes/21_prescripcion_por_cliente.csv
+reportes/21_tablero_plano.csv
+!modelos/metadata.json

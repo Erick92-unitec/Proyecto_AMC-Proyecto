@@ -1,0 +1,16 @@
+﻿variable_original,destino,motivo,variable_en_matriz,rol_en_matriz,detalle
+custid,excluida,identificador,N/A,Excluida,Identificador alfanumérico de cliente; se usa únicamente para deduplicación previa.
+retained,derivada,reemplazada por derivada,churn,Objetivo (clase positiva = 1),Transformada mediante churn = 1 - retained para modelar la fuga.
+created,derivada,reemplazada por derivada,antiguedad_dias; dias_a_1a_compra,Numérica derivada,Fecha de alta usada con fecha fija 2018-01-16 y con firstorder.
+firstorder,derivada,reemplazada por derivada,dias_a_1a_compra,Numérica derivada,Centinelas '1/0/00' y '1/1/04' convertidos a NaN; negativos recortados a 0.
+lastorder,excluida,fuga de información,N/A,Excluida,Fuga temporal directa sobre la última actividad posterior al periodo de observación.
+numberofemails,excluida,fuga de información,N/A,Excluida,Exposición a campañas asociada mecánicamente a la retención (0 correos = 0% retención).
+emailopentate,excluida,fuga de información,N/A,Excluida,Tasa dependiente de numberofemails y del estado de actividad del cliente.
+emailclickrate,excluida,fuga de información,N/A,Excluida,Tasa dependiente de numberofemails y del estado de actividad del cliente.
+avgordersize,incluida,sin fuga (conservada en matriz),avgordersize,Numérica,Monto promedio por orden.
+orderfrequency,incluida,sin fuga (conservada en matriz),orderfrequency,Numérica,Frecuencia promedio de órdenes.
+paperlesscommunication,incluida,sin fuga (conservada en matriz),paperlesscommunication,Binaria,Preferencia de comunicación sin papel (0/1).
+automaticrefill,incluida,sin fuga (conservada en matriz),automaticrefill,Binaria,Suscripción a recarga automática (0/1).
+doorstepdelivery,incluida,sin fuga (conservada en matriz),doorstepdelivery,Binaria,Entrega a domicilio habilitada (0/1).
+favoriteday,incluida,sin fuga (conservada en matriz),favoriteday,Nominal,Día preferido de compra.
+city,incluida,sin fuga (conservada en matriz),city,Nominal,"Ciudad del cliente (TGU, SAP, CBA, CHT)."

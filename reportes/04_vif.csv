@@ -1,0 +1,6 @@
+﻿variable,vif,umbral,supera_umbral,decision
+numberofemails,1.0238,5.0,False,Sin multicolinealidad problemática (VIF < 5.0)
+emailopentate,1.4383,5.0,False,Sin multicolinealidad problemática (VIF < 5.0)
+emailclickrate,1.4391,5.0,False,Sin multicolinealidad problemática (VIF < 5.0)
+avgordersize,1.0154,5.0,False,Sin multicolinealidad problemática (VIF < 5.0)
+orderfrequency,1.0082,5.0,False,Sin multicolinealidad problemática (VIF < 5.0)

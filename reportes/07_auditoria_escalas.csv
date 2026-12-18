@@ -1,0 +1,5 @@
+﻿variable,n_antes,media_antes,desv_antes,varianza_antes,asimetria_antes,aporte_varianza_antes_pct,n_despues,media_despues,desv_despues,varianza_despues,asimetria_despues,aporte_varianza_despues_pct
+avgordersize,23843,62.180193,41.941539,1759.092686,13.440206,0.3691,23843,0.0,1.000021,1.000042,-0.486021,25.0
+dias_a_1a_compra,23828,42.277908,125.715443,15804.372506,5.463563,3.3159,23843,0.0,1.000021,1.000042,0.846282,25.0
+orderfrequency,23843,0.038354,0.107403,0.011535,10.677787,0.0,23843,-0.0,1.000021,1.000042,0.49921,25.0
+antiguedad_dias,23843,1604.704735,677.536108,459055.177642,-0.528181,96.315,23843,-0.0,1.000021,1.000042,-0.528181,25.0

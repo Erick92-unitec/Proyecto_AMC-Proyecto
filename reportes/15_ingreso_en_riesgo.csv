@@ -1,0 +1,16 @@
+﻿concepto,valor,unidad
+Clientes en la matriz de modelado,29804.0,clientes
+Tasa base de fuga,20.55,%
+Clientes que se fugan,6124.0,clientes
+"Ticket promedio (entrenamiento, Directiva 14)",62.1802,L
+Frecuencia media (entrenamiento),0.038354,pedidos por día
+Frecuencia anualizada,14.0,compras por año
+INGRESO ANUAL EN RIESGO (central),5330821.04,L
+Ingreso en riesgo conservador (6 compras por fuga),2284749.27,L
+Clientes por punto porcentual de retención,298.0,clientes
+Valor anual de un punto de retención (central),259437.93,L
+Costo de un Falso Negativo (conservador),373.08,L
+Costo de un Falso Negativo (central),870.48,L
+Costo de un Falso Positivo,24.87,L
+Razón FN : FP (central),35.0,veces
+Fugados con frecuencia 0 (entrenamiento),63.8,%

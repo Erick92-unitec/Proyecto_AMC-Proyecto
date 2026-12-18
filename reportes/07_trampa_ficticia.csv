@@ -1,0 +1,3 @@
+﻿especificacion,n_filas,n_columnas,rango_matricial,deficit_rango,rango_completo,columnas
+Intercepto + One-Hot completo (drop=None),23843,12,10,2,False,intercepto | city_CBA | city_CHT | city_SAP | city_TGU | favoriteday_Friday | favoriteday_Monday | favoriteday_Saturday | favoriteday_Sunday | favoriteday_Thursday | favoriteday_Tuesday | favoriteday_Wednesday
+Intercepto + One-Hot drop='first',23843,10,10,0,True,intercepto | city_CHT | city_SAP | city_TGU | favoriteday_Monday | favoriteday_Saturday | favoriteday_Sunday | favoriteday_Thursday | favoriteday_Tuesday | favoriteday_Wednesday

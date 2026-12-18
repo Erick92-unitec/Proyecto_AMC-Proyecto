@@ -1,0 +1,11 @@
+﻿agrupacion,variable,n_grupos,var_min,var_max,razon_varianzas,levene_estadistico,levene_p,decision_levene,bartlett_estadistico,bartlett_p,decision_bartlett
+retained,numberofemails,2,67.899182,146.243509,2.1538,1790.7018,0.0,Heterocedasticidad (rechaza H0),1223.944,3.8162534538450127e-268,Heterocedasticidad (rechaza H0)
+retained,emailopentate,2,779.157127,1143.182963,1.4672,0.398,0.5281294540527648,Homocedasticidad (no rechaza H0),384.6302,1.2215229248499217e-85,Heterocedasticidad (rechaza H0)
+retained,emailclickrate,2,75.752862,231.833618,3.0604,20.9598,4.709036831349875e-06,Heterocedasticidad (rechaza H0),3674.0188,0.0,Heterocedasticidad (rechaza H0)
+retained,avgordersize,2,1670.342301,1794.296772,1.0742,0.4443,0.5050728475406155,Homocedasticidad (no rechaza H0),12.6519,0.00037517991862955763,Heterocedasticidad (rechaza H0)
+retained,orderfrequency,2,0.010086,0.010665,1.0574,2.7738,0.09582849334962042,Homocedasticidad (no rechaza H0),7.5022,0.006162254776393022,Heterocedasticidad (rechaza H0)
+city,numberofemails,4,226.010847,345.893063,1.5304,180.9765,2.698504062126694e-116,Heterocedasticidad (rechaza H0),415.3538,1.0453488350181138e-89,Heterocedasticidad (rechaza H0)
+city,emailopentate,4,810.85054,923.045488,1.1384,46.5648,5.1663544660766e-30,Heterocedasticidad (rechaza H0),38.5519,2.1596717286536645e-08,Heterocedasticidad (rechaza H0)
+city,emailclickrate,4,85.418484,156.107268,1.8276,133.5358,6.164581888053503e-86,Heterocedasticidad (rechaza H0),830.5537,1.0225847348175187e-179,Heterocedasticidad (rechaza H0)
+city,avgordersize,4,1223.781173,2122.264236,1.7342,41.8182,5.871649555971178e-27,Heterocedasticidad (rechaza H0),897.9306,2.4882423621727208e-194,Heterocedasticidad (rechaza H0)
+city,orderfrequency,4,0.009138,0.015911,1.7412,8.7181,8.900610777141612e-06,Heterocedasticidad (rechaza H0),297.258,3.901275377758248e-64,Heterocedasticidad (rechaza H0)

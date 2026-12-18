@@ -1,0 +1,6 @@
+﻿variable,n,q1,mediana,q3,iqr,cerco_inferior_1_5,cerco_superior_1_5,cerco_inferior_3_0,cerco_superior_3_0,n_outliers_moderados,pct_outliers_moderados,n_outliers_extremos,pct_outliers_extremos,n_outliers_totales,pct_outliers_totales,retencion_en_outliers_pct,retencion_fuera_outliers_pct,retencion_extremos_pct
+numberofemails,29820,16.0,33.0,43.0,27.0,-24.5,83.5,-65.0,124.0,6,0.0201,5,0.0168,11,0.0369,100.0,79.43,100.0
+emailopentate,29820,0.0,12.5,39.300351,39.300351,-58.950527,98.250878,-117.901054,157.201405,1052,3.5278,0,0.0,1052,3.5278,41.73,80.82,
+emailclickrate,29820,0.0,0.0,6.666667,6.666667,-10.0,16.666667,-20.0,26.666667,1649,5.5298,1277,4.2824,2926,9.8122,80.45,79.33,70.24
+avgordersize,29820,40.02,51.19,74.855,34.835,-12.2325,127.1075,-64.485,179.36,1174,3.937,470,1.5761,1644,5.5131,78.89,79.47,77.45
+orderfrequency,29820,0.0,0.0,0.041667,0.041667,-0.0625,0.104167,-0.125,0.166667,2052,6.8813,1497,5.0201,3549,11.9014,81.18,79.21,79.89

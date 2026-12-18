@@ -1,0 +1,8 @@
+ACTA DE RECEPCION DEL DATO CRUDO - AN74202
+Archivo: Training_data.csv
+Ruta: C:\Proyecto_AMC\Proyecto\ARCHIVO\Training_data.csv
+Tamano (bytes): 2415448
+Algoritmo: SHA-256
+Hash: 4692BD31AEE483D9A7ECE66D282E68A3AC02337DE32424507FC27F57A9D6BC0D
+Fecha y hora de registro: 2026-12-04 09:33:17
+Estado: solo lectura (attrib +R)

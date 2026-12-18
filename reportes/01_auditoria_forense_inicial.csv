@@ -1,0 +1,25 @@
+﻿categoria,hallazgo,conteo,porcentaje,detalle
+Dimensiones,Total de registros,29820,100.0,Lectura inmutable de Training_data.csv
+Dimensiones,Total de variables,15,,15 columnas originales
+Nulos explícitos,Total de celdas NaN explícitas,0,0.0,0 nulos explícitos en el CSV crudo
+Nulos ocultos,created: cadenas no convertibles ('1/0/00'),0,0.0,Centinela '1/0/00' = 0
+Nulos ocultos,created: fecha comodín '1/1/04',0,0.0,Reemplazado por NaT en auditoría
+Nulos ocultos,firstorder: cadenas no convertibles ('1/0/00'),12,0.0402,Centinela '1/0/00' = 12
+Nulos ocultos,firstorder: fecha comodín '1/1/04',4,0.0134,Reemplazado por NaT en auditoría
+Nulos ocultos,lastorder: cadenas no convertibles ('1/0/00'),23,0.0771,Centinela '1/0/00' = 23
+Nulos ocultos,lastorder: fecha comodín '1/1/04',10,0.0335,Reemplazado por NaT en auditoría
+Duplicados,Filas exactas duplicadas (sobrantes),0,0.0,0 filas involucradas
+Duplicados,custid repetidos (IDs distintos),11,0.0369,22 filas exportadas a 01b_custid_duplicados.csv
+Duplicados,Filas idénticas ignorando custid (sobrantes),89,0.2985,159 filas involucradas
+Ruido estructural,firstorder anterior a created,654,2.1932,Inconsistencia cronológica entre alta y primera compra
+Ruido estructural,lastorder anterior a firstorder,0,0.0,Inconsistencia cronológica entre primera y última compra
+Ruido estructural,"emailopentate fuera de [0, 100]",0,0.0,Validación de rango porcentual
+Ruido estructural,"emailclickrate fuera de [0, 100]",0,0.0,Validación de rango porcentual
+Ruido estructural,emailclickrate > emailopentate,0,0.0,Clics superiores a aperturas
+Ruido estructural,avgordersize == 0,8,0.0268,Órdenes con monto promedio cero
+Ruido estructural,Clientes con numberofemails == 0,3340,11.2005,Tasa de retención = 0.00%
+Ceros (escala de razón),Ceros totales en numberofemails,3340,11.2005,Reales=3340 | Estructurales=0
+Ceros (escala de razón),Ceros totales en emailopentate,7492,25.1241,Reales=4152 | Estructurales=3340
+Ceros (escala de razón),Ceros totales en emailclickrate,15122,50.7109,Reales=11782 | Estructurales=3340
+Ceros (escala de razón),Ceros totales en avgordersize,8,0.0268,Reales=8 | Estructurales=0
+Ceros (escala de razón),Ceros totales en orderfrequency,18211,61.0698,Reales=18211 | Estructurales=0

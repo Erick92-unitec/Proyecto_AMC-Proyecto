@@ -1,0 +1,5 @@
+﻿modelo,mejores_hiperparametros,auc_entrenamiento,auc_validacion,auc_validacion_std,auc_validacion_fmt,recall_validacion,recall_validacion_std,recall_validacion_fmt,pr_auc_validacion,pr_auc_validacion_std,pr_auc_validacion_fmt,brecha_auc,tiempo_s
+HistGradientBoosting,"learning_rate=0.1, max_depth=5, max_iter=200",0.773399,0.732381,0.003867,0.7324 ± 0.0039,0.679115,0.009778,0.6791 ± 0.0098,0.400478,0.013415,0.4005 ± 0.0134,0.041018,35.51
+Random Forest,"max_depth=14, min_samples_leaf=20",0.803108,0.72907,0.00444,0.7291 ± 0.0044,0.649111,0.009142,0.6491 ± 0.0091,0.396736,0.012303,0.3967 ± 0.0123,0.074038,74.13
+SVM (RBF),"C=1.0, gamma='scale' (sin rejilla)",0.721013,0.680047,0.006041,0.6800 ± 0.0060,0.579093,0.035095,0.5791 ± 0.0351,0.335113,0.006943,0.3351 ± 0.0069,0.040965,418.9
+Regresión Logística,C=10,0.660167,0.656416,0.004659,0.6564 ± 0.0047,0.558888,0.011717,0.5589 ± 0.0117,0.33537,0.011886,0.3354 ± 0.0119,0.003751,14.73

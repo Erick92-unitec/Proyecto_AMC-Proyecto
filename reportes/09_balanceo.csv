@@ -1,0 +1,5 @@
+﻿estrategia,roc_auc_val,roc_auc_val_std,recall_val,recall_val_std,precision_val,precision_val_std,pr_auc_val,pr_auc_val_std,roc_auc_train,brecha_auc,tiempo_s
+(a) Sin balanceo,0.732714,0.002373,0.078181,0.013845,0.556971,0.054413,0.402005,0.010341,0.776743,0.044028,12.43
+(b) class_weight='balanced',0.732381,0.003867,0.679115,0.009778,0.336404,0.006296,0.400478,0.013415,0.773399,0.041018,15.23
+(c) Submuestreo aleatorio (RandomUnderSampler),0.72621,0.005353,0.693,0.011129,0.33009,0.008558,0.38996,0.011927,0.761669,0.035459,4.6
+(d) SMOTE-NC dentro de cada pliegue,0.714817,0.004635,0.578897,0.009829,0.347976,0.006392,0.377523,0.012873,0.79331,0.078493,29.9

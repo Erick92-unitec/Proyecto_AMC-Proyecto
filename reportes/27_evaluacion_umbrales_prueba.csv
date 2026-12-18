@@ -1,0 +1,7 @@
+﻿escenario,umbral,tn,fp,fn,tp,recall,precision,exactitud,pct_alertado,costo_total_conservador,ahorro_vs_nada_conservador,ahorro_pct_conservador,costo_total_central,ahorro_vs_nada_central,ahorro_pct_central
+No hacer nada (referencia),,4736,0,1225,0,0.0,0.0,0.794498,0.0,457023.0,0.0,0.0,1066338.0,0.0,0.0
+Umbral estándar 0.50,0.5,4646,90,1131,94,0.076735,0.51087,0.795169,3.0867,424191.78,32831.22,7.18,986751.18,79586.82,7.46
+Umbral congelado (Riesgo Crítico),0.320348,4098,638,749,476,0.388571,0.427289,0.767321,18.6881,295303.98,161719.02,35.39,667856.58,398481.42,37.37
+Umbral económico operable (Recall OOF >= 0.80),0.16,2340,2396,204,1021,0.833469,0.2988,0.563832,57.3226,135696.84,321326.16,70.31,237166.44,829171.56,77.76
+Umbral de costo mínimo puro (conservador),0.06,767,3969,11,1214,0.99102,0.234227,0.332327,86.9485,102812.91,354210.09,77.5,108284.31,958053.69,89.85
+Umbral de costo mínimo puro (central),0.02,306,4430,1,1224,0.999184,0.216484,0.256668,94.8499,110547.18,346475.82,75.81,111044.58,955293.42,89.59

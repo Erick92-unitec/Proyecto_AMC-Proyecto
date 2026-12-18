@@ -1,0 +1,6 @@
+﻿segmento,clientes,pct_base,probabilidad_media,tasa_fuga_observada_ref,ingreso_mensual_total,rar_mensual_total,ltv_proyectado_medio
+Riesgo Crítico,5752,19.3,0.4283,0.4583,396948.76,161369.72,289.99
+Riesgo Moderado · Alto Valor,6284,21.08,0.2292,0.2357,827023.86,195590.49,837.93
+Riesgo Moderado · Bajo Valor,4993,16.75,0.2234,0.2265,19230.6,4371.09,25.04
+Bajo Riesgo · Alto Valor,7023,23.56,0.0873,0.0658,1164702.43,95632.28,1475.3
+Bajo Riesgo · Bajo Valor,5752,19.3,0.0836,0.072,19094.02,1640.67,29.31

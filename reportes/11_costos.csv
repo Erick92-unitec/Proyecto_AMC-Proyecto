@@ -1,0 +1,5 @@
+﻿escenario,conjunto,umbral,pct_base_alertada,ticket_promedio_train,costo_unitario_fn,costo_unitario_fp,razon_fn_fp,tn,fp,fn,tp,costo_total,ahorro_vs_nada
+No hacer nada (nadie alertado),"Prueba (n=5,961)",,0.0,62.1802,373.0812,24.8721,15.0,4736,0,1225,0,457024.42,0.0
+Modelo sin calibrar (umbral 0.50),"Prueba (n=5,961)",0.5,42.0903,62.1802,373.0812,24.8721,15.0,3086,1650,366,859,177586.63,279437.79
+"Umbral operativo (calibrado P80, capacidad 20%)","Prueba (n=5,961)",0.320348,18.6881,62.1802,373.0812,24.8721,15.0,4098,638,749,476,295306.17,161718.25
+Umbral de costo mínimo (hallado en OOF train),"Prueba (n=5,961) / ref. OOF",0.06,86.9485,62.1802,373.0812,24.8721,15.0,767,3969,11,1214,102821.17,354203.25

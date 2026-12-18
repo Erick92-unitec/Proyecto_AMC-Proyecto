@@ -1,0 +1,13 @@
+﻿estrategia,parametro,etiqueta_parametro,valor_base,valor_min,valor_max,roi_base_pct,roi_en_min_pct,roi_en_max_pct,roi_bajo_pct,roi_alto_pct,amplitud_pp
+probabilidad,EFICACIA_RETENCION,Eficacia de retención,0.3,0.15,0.45,30.58,-34.71,95.87,-34.71,95.87,130.58
+probabilidad,MARGEN,Margen bruto,0.35,0.25,0.45,30.58,-6.73,67.89,-6.73,67.89,74.62
+probabilidad,OFERTA_FIJA,Costo de oferta fija,24.87,12.44,37.31,30.58,142.99,-10.74,-10.74,142.99,153.73
+probabilidad,CAPACIDAD,Capacidad de contacto,0.2,0.1,0.3,30.58,-20.64,45.82,-20.64,45.82,66.46
+probabilidad,TASA_DESCUENTO,Tasa de descuento,0.1,0.05,0.15,30.58,40.88,21.58,21.58,40.88,19.3
+probabilidad,HORIZONTE_ANIOS,Horizonte (años),3.0,1.0,5.0,30.58,-29.07,49.15,-29.07,49.15,78.22
+valor_esperado,EFICACIA_RETENCION,Eficacia de retención,0.3,0.15,0.45,334.0,117.0,551.0,117.0,551.0,434.0
+valor_esperado,MARGEN,Margen bruto,0.35,0.25,0.45,334.0,210.0,458.0,210.0,458.0,248.0
+valor_esperado,OFERTA_FIJA,Costo de oferta fija,24.87,12.44,37.31,334.0,707.59,196.66,196.66,707.59,510.93
+valor_esperado,CAPACIDAD,Capacidad de contacto,0.2,0.1,0.3,334.0,571.91,218.68,218.68,571.91,353.23
+valor_esperado,TASA_DESCUENTO,Tasa de descuento,0.1,0.05,0.15,334.0,371.09,301.8,301.8,371.09,69.29
+valor_esperado,HORIZONTE_ANIOS,Horizonte (años),3.0,1.0,5.0,334.0,103.63,448.63,103.63,448.63,345.0

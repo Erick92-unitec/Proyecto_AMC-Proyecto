@@ -1,0 +1,3 @@
+﻿variable,drop,handle_unknown,n_categorias,categorias,n_calibradores,ajustes_en_memoria,prob_cba_friday,prob_zzz_feriado,diferencia_abs,tolerancia,cumple_tolerancia
+city,first,ignore,4,CBA | CHT | SAP | TGU,5,0,0.3380584673,0.3380584673,0.0,1e-06,True
+favoriteday,first,ignore,7,Friday | Monday | Saturday | Sunday | Thursday | Tuesday | Wednesday,5,0,0.3380584673,0.3380584673,0.0,1e-06,True

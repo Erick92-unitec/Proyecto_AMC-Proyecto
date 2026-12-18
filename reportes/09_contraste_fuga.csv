@@ -1,0 +1,3 @@
+﻿escenario,variables_fuga_incluidas,roc_auc_val,roc_auc_val_std,recall_val,recall_val_std,precision_val,pr_auc_val,roc_auc_train,brecha_auc
+ESCENARIO LIMPIO (sin variables de fuga),Ninguna,0.732381,0.003867,0.679115,0.009778,0.336404,0.400478,0.773399,0.041018
+ESCENARIO CONTAMINADO — solo evidencia,"numberofemails, emailopentate, emailclickrate",0.988199,0.00223,0.936927,0.00267,0.907353,0.975533,0.995297,0.007099

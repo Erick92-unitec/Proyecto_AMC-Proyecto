@@ -1,0 +1,21 @@
+﻿nombre,valor,rango,fuente
+DIAS_MES,30.416667,Fijo,Calendario estándar (365 / 12)
+COMPRAS_MIN_ANIO,1,Fijo,Supuesto operativo Avance 3 (piso anual para frecuencia cero)
+MARGEN,0.35,0.25 a 0.45,Supuesto financiero Avance 3 (margen bruto minorista)
+TASA_DESCUENTO,0.1,0.05 a 0.15,Supuesto financiero Avance 3 (tasa anual de descuento VPN)
+HORIZONTE_ANIOS,3,1 a 5,Supuesto financiero Avance 3 (horizonte CLV en años)
+CAPACIDAD,0.2,0.1 a 0.3,Avance 2 Fase V / MODEL_CARD.md (top 20 % operativo)
+COSTO_CONTACTO,2.0,Fijo,Supuesto operativo Avance 3 (u.m. por contacto)
+OFERTA_FIJA,24.87,12.44 a 37.31,"Avance 2: costo FP (20 % descuento en 2 compras al ticket medio, reportes/11_costos.csv)"
+DESCUENTO_PROPORCIONAL,0.2,Fijo,Avance 2 Fase V (script 11_calibracion_umbral_costos.py)
+COMPRAS_OFERTA,2,Fijo,Avance 2 Fase V (script 11_calibracion_umbral_costos.py)
+EFICACIA_RETENCION,0.3,0.15 a 0.45,Avance 2 (script 15_valoracion_financiera.py)
+EFICACIA_BLINDAJE,0.2,Fijo,Supuesto prescriptivo Avance 3
+EFICACIA_REACTIVACION,0.1,Fijo,Supuesto prescriptivo Avance 3
+COSTO_BLINDAJE,10.0,Fijo,Supuesto prescriptivo Avance 3 (u.m. por cliente)
+COSTO_DESARROLLO,5.0,Fijo,Supuesto prescriptivo Avance 3 (u.m. por cliente)
+COSTO_MANTENER,1.0,Fijo,Supuesto prescriptivo Avance 3 (u.m. por cliente)
+UPLIFT_LEALES,0.1,Fijo,Supuesto prescriptivo Avance 3 (incremento de valor)
+UMBRAL_CONGELADO,0.320348,Fijo,Modelo congelado pipeline_campeon_v1.joblib / MODEL_CARD.md
+TASA_BASE,0.2055,Fijo,"datos/matriz_modelado.parquet / MODEL_CARD.md (6,124 / 29,804)"
+FECHA_REF,2018-01-16,Fijo,scripts/preprocesador.py / MODEL_CARD.md (fecha de corte)

@@ -1,0 +1,10 @@
+﻿puesto,variable,caida_auc_media,caida_auc_std
+1,antiguedad_dias,0.182265,0.006321
+2,paperlesscommunication,0.047509,0.003237
+3,orderfrequency,0.028387,0.003118
+4,dias_a_1a_compra,0.02236,0.002462
+5,avgordersize,0.011618,0.002366
+6,automaticrefill,0.009099,0.002248
+7,city,0.00398,0.001245
+8,doorstepdelivery,0.001856,0.001333
+9,favoriteday,5.1e-05,0.000342

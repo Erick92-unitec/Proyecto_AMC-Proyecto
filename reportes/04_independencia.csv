@@ -1,0 +1,4 @@
+﻿orden_evaluado,n_observaciones,r2_modelo_lineal,durbin_watson,decision
+Orden original del archivo,29820,0.563771,1.419512,Autocorrelación positiva (DW < 1.5)
+Ordenado por fecha created,29820,0.563771,1.432145,Autocorrelación positiva (DW < 1.5)
+Barajado aleatorio (random_state=42),29820,0.563771,1.981978,Independencia aceptable (1.5 <= DW <= 2.5)

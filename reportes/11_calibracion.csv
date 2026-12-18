@@ -1,0 +1,3 @@
+﻿etapa,brier,probabilidad_media,tasa_base_prueba,umbral,alertas_test,pct_base_alertada,accuracy,precision,recall,f1,tn,fp,fn,tp,recall_top20,lift_top10
+"Sin calibrar (prueba, umbral 0.50)",0.206108,0.443686,0.205502,0.5,2509,42.0903,0.661802,0.342367,0.701224,0.460096,3086,1650,366,859,0.408163,2.3759
+"Calibrado isotónico (prueba, umbral operativo P80)",0.143988,0.203433,0.205502,0.320348,1114,18.6881,0.767321,0.427289,0.388571,0.407012,4098,638,749,476,0.408163,2.3759

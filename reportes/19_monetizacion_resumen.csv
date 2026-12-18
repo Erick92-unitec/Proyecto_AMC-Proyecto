@@ -1,0 +1,21 @@
+﻿concepto,valor,unidad
+Puntaje de cartera (nota metodológica),Estimación in-sample en 80 % entrenamiento y out-of-sample en 20 % prueba,texto
+Clientes en cartera valorada,29804,clientes
+Tasa de retención observada,79.45,%
+Ingreso mensual total de cartera,2426999.67,u.m./mes
+Flujo mensual expuesto (RAR mensual total),458604.25,u.m./mes
+Porcentaje del flujo mensual expuesto sobre ingreso,18.9,%
+Flujo anual expuesto (RAR anual total),5503250.97,u.m./año
+Ingreso mensual medio por cliente,81.43,u.m./mes
+Ingreso mensual mediano por cliente,6.06,u.m./mes
+LTV histórico total,46853503.96,u.m.
+LTV histórico medio,1572.05,u.m.
+LTV histórico mediano,117.73,u.m.
+LTV proyectado total (horizonte 3 años),17588165.12,u.m.
+LTV proyectado medio,590.13,u.m.
+LTV proyectado mediano,42.24,u.m.
+LTV proyectado medio: clientes retenidos (churn = 0),626.47,u.m.
+LTV proyectado medio: clientes fugados (churn = 1),449.58,u.m.
+Coeficiente de Gini del flujo expuesto (RAR),0.8228,índice (0 a 1)
+% de clientes superiores que concentra el 50 % del RAR,4.26,%
+% de clientes superiores que concentra el 80 % del RAR,14.53,%

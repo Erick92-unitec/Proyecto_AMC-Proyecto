@@ -1,0 +1,4 @@
+﻿estrategia,contactos,fugas_esperadas,fugas_reales_referencia,salvamentos_esperados,beneficio_bruto,costo_fijo,costo_proporcional,beneficio_neto_fijo,beneficio_neto_proporcional,roi_fijo_pct,roi_proporcional_pct,costo_por_salvamento_fijo,costo_por_salvamento_proporcional,equilibrio_eficacia_fijo,equilibrio_eficacia_proporcional
+aleatorio,5961,1222.7,1224.84,366.81,163023.62,160172.07,160297.15,2851.55,2726.47,1.78,1.7,436.66,437.0,0.295,0.295
+probabilidad,5961,2530.24,2708.0,759.07,209155.11,160172.07,144434.6,48983.04,64720.51,30.58,44.81,211.01,190.28,0.23,0.21
+valor_esperado,5961,1315.64,1397.0,394.69,695146.1,160172.07,214364.45,534974.03,480781.65,334.0,224.28,405.81,543.12,0.07,0.095
