@@ -83,6 +83,8 @@ def tabla_html(df: pd.DataFrame, max_filas: int | None = None, precision: int = 
         color: {AZUL};
         background: #FFFFFF;
         vertical-align: top;
+        white-space: normal;
+        word-wrap: break-word;
     }}
     .unitec-tabla-wrap tbody tr:nth-child(even) td {{
         background: #F7FAFF;
@@ -90,7 +92,8 @@ def tabla_html(df: pd.DataFrame, max_filas: int | None = None, precision: int = 
     </style>
     <div class="unitec-tabla-wrap">{html_tabla}</div>
     """
-    st.markdown(estilo, unsafe_allow_html=True)
+    html_compacto = " ".join(l.strip() for l in estilo.splitlines())
+    st.markdown(html_compacto, unsafe_allow_html=True)
 
 
 @st.cache_data
